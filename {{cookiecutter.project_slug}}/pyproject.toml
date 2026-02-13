@@ -1,0 +1,27 @@
+[project]
+name = "{{ cookiecutter.project_slug }}"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">= {{ cookiecutter.python_version }}"
+
+authors = [
+    { name = "{{ cookiecutter.author_name }}", email = "{{ cookiecutter.author_email }}" }
+]
+
+keywords = [
+{% for kw in cookiecutter.keywords.split(',') %}
+    "{{ kw.strip() }}",
+{% endfor %}
+]
+
+license = { file = "LICENSE" }
+
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.scripts]
+{{ cookiecutter.project_slug }} = "{{ cookiecutter.package_name }}.main:main"
+

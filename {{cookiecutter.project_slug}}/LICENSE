@@ -1,0 +1,23 @@
+{% if cookiecutter.license == "MIT" %}
+MIT License
+
+Copyright (c) {{ cookiecutter.author_name }}
+
+Permission is hereby granted...
+{% elif cookiecutter.license == "Apache-2.0" %}
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+...
+{% elif cookiecutter.license == "BSD-3-Clause" %}
+BSD 3-Clause License
+
+...
+{% elif cookiecutter.license == "Proprietary" %}
+Copyright (c) {{ cookiecutter.author_name }}
+
+All rights reserved.
+{% elif cookiecutter.license == "Custom" %}
+Add your custom license text here.
+{% endif %}
